@@ -54,7 +54,7 @@ Stats are what determine how much damage you can take or receive, and how resili
 * Health - Affects how much HP you have. If your HP reaches 0, you faint and are unable to attack or battle.
 * Attack and Defense - Affects strong your physical attacks are, or how resilient you are to them.
 * Special Attack and Special Defense - Like above, but this is for non-physical, aka Special, attacks.
-* Speed - Outside of [[Battles|battle]], this does nothing. Inside of a battle, this determines who goes first, along with [[Moves#priority|move priority]].
+* Speed - Outside of [[battle|Battles]], this does nothing. Inside of a battle, this determines who goes first, along with [[move priority|Moves#priority]].
 
 ##See Also
 <http://bulbapedia.bulbagarden.net/wiki/Statistic>
