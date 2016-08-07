@@ -15,11 +15,9 @@ The stats are broken into 6 categories: Health, Attack, Special_Attack, Defense,
 **Warning, Lots of math ahead**:
 
 The equation for stats is quite complex, so we are going to break it down into smaller parts. The first part is where the Base, IV, and EV stats are thrown together. We're going to call this S, and it is equal like so:
-```
-    |   (2*Base+IV+EV)*Level  |
-S = |   --------------------  |
-    |--        100          --|
-```
+
+![](https://raw.githubusercontent.com/Coolway99/Discord-Pokebot/wiki_stuff/wiki/stats/equation1.png)
+
 Note: Those outer brackets mean floor. A floor means that no matter what, it's rounded down to the nearest whole number. (ex: the floor of 5.9 equals 5)
 
 "Level" is the Level of the pokemon, and information can be found [[here|Levels]].
