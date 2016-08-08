@@ -35,7 +35,34 @@ All commands will be separated by purpose into separate categories, and then alp
 |setStat|setStats, ss|&lt;statname&gt; &lt;amount&gt; (IV or EV)|Sets the user's stats. If IV or EV is specified, it sets those instead, otherwise it adjusts the base stats. [[More information can be found here|Stats]].|
 |printStats|printInfo, ps, pi||Sends you a PM with a heavy breakdown of every factor that goes into your stats. It also includes things like [[Nature|Natures]] and [[Ability|Abilities]] as well as the total [[point|Points]] breakdown of all 3 categories|
 
+##Abilities and Nature
+|Command|Alternate Spellings|Arguments|Use|
+|:-----:|:-----------------:|:-------:|:-:|
+|getAbility|gn|(@mention)|Lists the user's [[ability|Abilities]]|
+|getNature|gn|(@mention)|Lists the user's [[nature|Natures]], and any effects it has on their stats|
+|listAllAbilities|laa||Sends you a PM with every [[ability|Abilities]] the bot knows of and their cost|
+|listAllNatures|lan||Sends you a PM with every [[nature|Natures]] the bot knows of|
+|setAbility|sa|&lt;ability&gt;|Sets your [[ability|Abilities]]|
+|setNature|sn|&lt;nature&gt;|Sets your [[nature|Natures]]|
 
+##Battles
+###Main article: [[Battles]]
+|Command|Alternate Spellings|Arguments|Use|
+|:-----:|:-----------------:|:-------:|:-:|
+|battle||&lt;turnTime&gt; &lt;@opponent, @opponent...&gt;|Starts a battle, notifying those who were invited to it. It's not limited to those who where invited. Currently battles are free-for-all, but may have other options in the future.|
+|joinBattle|jb|&lt;@mention&gt;|Joins a battle previously queued by the @mention. This is unneeded if you're the one that created the battle|
+|leaveBattle|lb||Can only be used inside of a battle, makes you forfeit and leave it immediately|
+|startBattle|sb||Starts a battle you previously queued with `battle`|
+
+##Points
+###Main article: [[Points]]
+###WIP
+|Command|Alternate Spellings|Arguments|Use|
+|:-----:|:-----------------:|:-------:|:-:|
+|getUsedPoints|gup|(@mention)|Gives the total amount of points used by the user|
+
+|Command|Alternate Spellings|Arguments|Use|
+|:-----:|:-----------------:|:-------:|:-:|
 
 &lt;&gt;
 é
