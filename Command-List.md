@@ -12,15 +12,21 @@ All commands will be separated by purpose into separate categories, and then alp
 |[Battles](#battles)|
 |[Points](#points)|
 |[Levels and Typing](#levels-and-typing)|
+|[Player Commands](#player-commands)|
 
 ##Uncategorized Commands
 |Command|Alternate Spellings|Arguments|Use|
 |:-----:|:-----------------:|:-------:|:-:|
+|<a href="#guilds" name"guilds">guilds</a>|||**(BOT OWNER ONLY)** displays how many guilds this bot is in|
 |<a href="#help" name="help">help</a>|||Gives a link to this page|
+|<a href="#info" name="info">info</a>|||Displays information about the bot, like the creator and it's license|
 |<a href="#listAllRoles" name="listAllRoles">listAllRoles</a>|||**(BOT OWNER ONLY)** creates a list of every role in the room, except @everyone|
-|<a  href="#saveAll "name="saveAll">saveAll</a>|||**(BOT OWNER ONLY)** saves all the players currently loaded into memory, and removes what it can|
-|<a  href="#spoof" name="spoof">spoof</a>||&lt;Command&gt; &lt;Command Augments...&gt;|**(BOT OWNER ONLY)** makes the bot run a command like a normal user, exclude the command prefix|
-|<a  href="#stop" name="stop">stop</a>|||**(BOT OWNER ONLY)** forces the bot to shut down, nuking any battles and saving all player data|
+|<a href="#saveAll "name="saveAll">saveAll</a>|||**(BOT OWNER ONLY)** saves all the players currently loaded into memory, and removes what it can|
+|<a href="#spoof" name="spoof">spoof</a>||&lt;Command&gt; &lt;Command Augments...&gt;|**(BOT OWNER ONLY)** makes the bot run a command like a normal user, exclude the command prefix|
+|<a href="#stop" name="stop">stop</a>|||**(BOT OWNER ONLY)** forces the bot to shut down, nuking any battles and saving all player data|
+|<a href="#webInterface" name="webInterface">webInterface</a>|wi||Gives a link to the web interface for the bot|
+|<a href="#version" name="version">version</a>|||Displays the current version of the bot|
+
 
 ##Attacking and Moves
 ###Main Article: [[Moves]]
@@ -32,11 +38,14 @@ All commands will be separated by purpose into separate categories, and then alp
 |<a href="#listMoves" name=listMoves">listMoves</a>|lm|(@mention)|Lists all the moves of the supplied user, slot number, and the remaining PP for each one
 |<a href="#listAllMoves" name="listAllMoves">listAllMoves</a>|lam||Sends you a PM with all the moves currently known by Pokébot
 |<a href="#setMove" name="setMove">setMove</a>|sm|&lt;slotnumber&gt; &lt;move&gt;|Sets the slot number to contain the specified move. If you have less than 4 moves already set, then it overrides the slot number to be the last one
+|<a href="#clearMove" name="clearMove">clearMove</a>|removeMove, deleteMove, cm, rm, dm|&lt;slotnumber&gt;|Removes the move in the given slot, shifting all other moves up.
+
 
 ##Stats
 ###Main Article: [[Stats]]
 |Command|Alternate Spellings|Arguments|Use|
 |:-----:|:-----------------:|:-------:|:-:|
+|<a href="#clearStats" name="clearStats">clearStats</a>|cs|||Clears your stats, the command will spit out more info|
 |<a href="#getStats" name="getStats">getStats</a>|gs, stats|(@mention)|Prints out the total end result calculation of stats for each stat. It also displays how much HP is left out of their maximum total as well as their nature. [[More information can be found on the page for Stats|Stats]].|
 |<a href="#setStats" name="setStats">setStats</a>|setStat, ss|&lt;statname&gt; &lt;amount&gt; (IV or EV)|Sets the user's stats. If IV or EV is specified, it sets those instead, otherwise it adjusts the base stats. [[More information can be found here|Stats]].|
 |<a href="#printStats" name="printStats">printStats</a>|printInfo, ps, pi||Sends you a PM with a heavy breakdown of every factor that goes into your stats. It also includes things like [[Nature|Natures]] and [[Ability|Abilities]] as well as the total [[point|Points]] breakdown of all 3 categories|
@@ -60,6 +69,7 @@ All commands will be separated by purpose into separate categories, and then alp
 |<a href="#joinBattle" name="joinBattle">joinBattle</a>|jb|&lt;@mention&gt;|Joins a battle previously queued by the @mention. This is unneeded if you're the one that created the battle|
 |<a href="#leaveBattle" name="leaveBattle">leaveBattle</a>|lb||Can only be used inside of a battle, makes you forfeit and leave it immediately|
 |<a href="#startBattle" name="startBattle">startBattle</a>|sb||Starts a battle you previously queued with `battle`|
+|<a href="#cancelBattle" name="cancelBattle">cancelBattle</a>|cb||Cancels a battle you previously queued with `battle`|
 
 ##Points
 ###Main article: [[Points]]
@@ -72,11 +82,16 @@ All commands will be separated by purpose into separate categories, and then alp
 |Command|Alternate Spellings|Arguments|Use|
 |:-----:|:-----------------:|:-------:|:-:|
 |<a href="#getLevel" name="getLevel">getLevel</a>|gl|(@mention)|Returns the level of the user|
-|<a href="#getTypes" name="getTypes">getTypes</a>|types, type, getType|(@mention)|Returns the typing of the user|
+|<a href="#getType" name="getType">getType</a>|types, type|(@mention)|Returns the typing of the user|
 |<a href="#setLevel" name="setLevel">setLevel</a>|sl|&lt;level&gt;|Sets your level to the new level|
 |<a href="#setType" name="setType">setType</a>|st|&lt;type&gt; (type)|Sets your type(s)|
 
-
+##Player Commands
+###Main article: [[Player]]
+|Command|Alternate Spellings|Arguments|Use|
+|:-----:|:-----------------:|:-------:|:-:|
+|<a href="#getSlot" name="getSlot">getSlot</a>|||Returns the current slot you're using|
+|<a href="#switchSlot" name="switchSlot">switchSlot</a>||&lt;slot&gt;|Changes your slot to the one specified, not usable inside a battle|
 
 
 &lt;&gt;
