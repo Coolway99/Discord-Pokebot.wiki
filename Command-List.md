@@ -1,6 +1,6 @@
 #This page is a work-in-progress
 ## How to use
-By default, Pokébot uses "==" as it's command prefix. Anything within &lt;&gt; is a mandatory argument, which means that you must include it. Anything within () is an option argument, which means it can be excluded from the command. There is a special scenario for (@mention), where if you exclude the mention it defaults to whoever sent the command. Some commands have more than one spelling, often abbreviation or alternate spellings of the same thing. The commands nor the arguments are case sensitive. Any commands that begin with "set" are usually not accessible inside of a battle.
+By default, Pokébot uses "==" as it's command prefix. Anything within &lt;&gt; is a mandatory argument, which means that you must include it. Anything within () is an optional argument, which means it can be excluded from the command. There is a special scenario for (@mention), where if you exclude the mention it defaults to whoever sent the command. Some commands have more than one spelling, often abbreviation or alternate spellings of the same thing. The commands nor the arguments are case sensitive. Any commands that begin with "set" are usually not accessible inside of a battle.
 
 All commands will be separated by purpose into separate categories, and then alphabetically sorted after that. It should be noted that the bot does not respond to commands that mention everyone.
 
